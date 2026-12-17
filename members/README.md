@@ -11,6 +11,7 @@ If you rename a file, their page address changes too.
 | `_schema.json` | Describes the format. Editors such as VS Code use it to check a file as it is filled in. |
 | `index.json` | The list of files the website loads. **A file not listed here won't appear on the site.** |
 | `check.py` | Checks every file against the format and that `index.json` matches the files present. |
+| `import_sheet.py` | Turns the filled-in members spreadsheet into member files: `python3 members/import_sheet.py dais-lab-members.xlsx`. |
 | `*.json` | One per person, current members and alumni. |
 
 ## Adding a new member
